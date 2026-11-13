@@ -1,0 +1,1 @@
+Not a medical device; not certified as a substitute for any certified system; supplied as is, under the [GPL](https://github.com/amorroma1/mfd-24/blob/main/LICENSE). · [Discussions](https://github.com/amorroma1/mfd-24/discussions) · [Issues](https://github.com/amorroma1/mfd-24/issues)
